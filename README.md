@@ -1,4 +1,3 @@
-I'm Tomasz, from Gdynia, Poland, and I make open-source apps for Linux, mostly for GNOME.
 
 | | |
 |---|---|
